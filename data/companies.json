@@ -1,0 +1,14 @@
+[
+  {"id": "c1", "name": "Saffron Courier", "domain": "saffron-courier.example", "industry": "logistics", "employees": 85, "city": "Lahore",
+   "contact": {"name": "Hina Malik", "role": "Head of Customer Experience", "email": "hina@saffron-courier.example", "source": "company website team page"}},
+  {"id": "c2", "name": "Bolt Bazaar", "domain": "boltbazaar.example", "industry": "ecommerce", "employees": 40, "city": "Karachi",
+   "contact": {"name": "Usman Tariq", "role": "Founder", "email": "usman@boltbazaar.example", "source": "founder's public profile"}},
+  {"id": "c3", "name": "Cedar Clinics", "domain": "cedarclinics.example", "industry": "healthcare", "employees": 300, "city": "Islamabad",
+   "contact": {"name": "Dr. Sana Iqbal", "role": "Operations Director", "email": "ops@cedarclinics.example", "source": "contact form page"}},
+  {"id": "c4", "name": "Pixel Pantry", "domain": "pixelpantry.example", "industry": "ecommerce", "employees": 12, "city": "Lahore",
+   "contact": {"name": "Ali Raza", "role": "Co-founder", "email": "ali@pixelpantry.example", "source": "company website footer"}},
+  {"id": "c5", "name": "Northline Steel", "domain": "northline.example", "industry": "manufacturing", "employees": 1200, "city": "Faisalabad",
+   "contact": {"name": "Kamran Shah", "role": "IT Manager", "email": "kamran@northline.example", "source": "trade directory"}},
+  {"id": "c6", "name": "Bloom Pharmacy", "domain": "bloompharmacy.example", "industry": "retail", "employees": 150, "city": "Karachi",
+   "contact": {"name": "Mehwish Ahmed", "role": "Customer Service Lead", "email": "mehwish@bloompharmacy.example", "source": "company website team page"}}
+]

@@ -1,0 +1,13 @@
+{
+  "description": "Pakistani businesses with high customer-message volume that could use a support automation pilot",
+  "industries": {"ecommerce": 25, "logistics": 25, "retail": 20, "healthcare": 10},
+  "employees": {"min": 20, "max": 500, "points": 15},
+  "cities": {"Lahore": 5, "Karachi": 5, "Islamabad": 5},
+  "signals": {
+    "whatsapp": {"points": 20, "patterns": ["whatsapp"]},
+    "hiring_support": {"points": 15, "patterns": ["hiring.*(support|customer service|call centre|call center)", "(support|customer service).*(vacanc|hiring|join)"]},
+    "support_volume": {"points": 15, "patterns": ["\\d[\\d,]* (orders|messages|parcels|deliveries) (a|per) (day|month)"]},
+    "complaints_public": {"points": 5, "patterns": ["response time", "waiting time", "late reply"]}
+  },
+  "min_score_to_draft": 50
+}

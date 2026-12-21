@@ -1,0 +1,12 @@
+[project]
+name = "lead-research-agent"
+version = "0.1.0"
+description = "Lead research and outreach drafting agent with a mandatory human approval gate. Never auto-sends. Offline, no API keys."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

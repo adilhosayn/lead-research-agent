@@ -1,0 +1,44 @@
+=== research and scoring ===
+Saffron Courier    score  95  facts 3  -> queued for approval #1
+                   why: industry:logistics +25, size_in_range +15, city:Lahore +5, signal:whatsapp +20, signal:hiring_support +15, signal:support_volume +15
+Bolt Bazaar        score  65  facts 1  -> queued for approval #2
+                   why: industry:ecommerce +25, size_in_range +15, city:Karachi +5, signal:whatsapp +20
+Cedar Clinics      score  30  facts 0  -> skipped: score below 50
+                   why: industry:healthcare +10, size_in_range +15, city:Islamabad +5
+Pixel Pantry       score  30  facts 0  -> skipped: score below 50
+                   why: industry:ecommerce +25, city:Lahore +5
+Northline Steel    score   0  facts 0  -> skipped: score below 50
+                   why: no matching criteria
+Bloom Pharmacy     score  95  facts 4  -> queued for approval #3
+                   why: industry:retail +20, size_in_range +15, city:Karachi +5, signal:whatsapp +20, signal:hiring_support +15, signal:support_volume +15, signal:complaints_public +5
+
+=== first draft in the approval queue ===
+To: hina@saffron-courier.example
+Subject: Support automation idea for Saffron Courier
+
+Hi Hina,
+
+I saw that Saffron Courier handles customer messages on WhatsApp ("Customers can now track parcels on WhatsApp by sending their tracking number"). Your site mentions "We deliver 4,000 parcels a day across Punjab", which likely means a lot of customer questions to keep up with.
+
+I build customer-support assistants that answer routine questions (order status, delivery, returns) and hand the conversation to a person when it needs one. Would a 15-minute call to see whether that fits your team be useful?
+
+If this isn't relevant, just reply "no thanks" and I won't contact you again.
+
+Adil Hussain
+AI engineer
+Sources:
+  - "Customers can now track parcels on WhatsApp by sending their tracking number." (saffron-courier.example (c1.txt))
+  - "We deliver 4,000 parcels a day across Punjab." (saffron-courier.example (c1.txt))
+
+=== send attempt before any approval ===
+messages written: 0
+
+=== reviewer actions ===
+#1 approved by Adil
+#2 rejected: wrong timing
+#3 approved, then its body was changed after approval
+
+=== send ===
+written to outbox: ['001-c1.eml']
+statuses: {1: 'sent', 2: 'rejected', 3: 'pending'}
+audit log: /tmp/outreach-demo-XXXX/audit.jsonl
